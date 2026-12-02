@@ -1650,6 +1650,84 @@
       "organization": "Stackwares",
       "addedDate": null,
       "stars": null
+    },
+    {
+      "id": "hngt",
+      "name": "hngt",
+      "slug": "hngt",
+      "description": "A free, zero-account public directory of live peer-to-peer video rooms and Google Meet rooms for studying together, coding buddies, gaming, and casual hangouts.",
+      "iconUrl": "https://hangouttt.me/assets/favicon.png",
+      "bannerUrl": "https://hangouttt.me/assets/og-image.png",
+      "category": "application",
+      "tags": [
+        "video-chat",
+        "webrtc",
+        "study-rooms",
+        "hangout",
+        "no-signup",
+        "supabase"
+      ],
+      "technologies": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Supabase",
+        "WebRTC"
+      ],
+      "author": {
+        "name": "kuroi17",
+        "github": "https://github.com/kuroi17",
+        "twitter": null
+      },
+      "links": {
+        "website": "https://hangouttt.me",
+        "github": "https://github.com/kuroi17/hangout",
+        "npm": null,
+        "documentation": null
+      },
+      "organization": null,
+      "addedDate": "2026-12-02",
+      "stars": null
+    },
+    {
+      "id": "flimsy",
+      "name": "flimsy",
+      "slug": "flimsy",
+      "description": "Local-first visual studio for React, Next.js, Vue, Svelte, Astro, Solid & HTML that syncs Tailwind edits directly into your source code via AST.",
+      "iconUrl": null,
+      "bannerUrl": null,
+      "category": "tool",
+      "tags": [
+        "visual-editor",
+        "tailwindcss",
+        "ast",
+        "react",
+        "nextjs",
+        "vue",
+        "svelte",
+        "astro",
+        "devtools"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js",
+        "Tailwind CSS",
+        "AST"
+      ],
+      "author": {
+        "name": "kuroi17",
+        "github": "https://github.com/kuroi17",
+        "twitter": null
+      },
+      "links": {
+        "website": "https://www.npmjs.com/package/flimsy-dev",
+        "github": "https://github.com/kuroi17/flimsy",
+        "npm": "https://www.npmjs.com/package/flimsy-dev",
+        "documentation": null
+      },
+      "organization": null,
+      "addedDate": "2026-12-02",
+      "stars": 59
     }
   ]
 }

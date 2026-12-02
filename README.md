@@ -62,6 +62,8 @@ A curated compilation of exceptional open-source projects crafted by talented Fi
   - [dataviz.ph](#datavizph)
 ---
 - [Casama](#casama)
+- [hngt](#hngt)
+- [flimsy](#flimsy)
 
 ## Vue Stripe
 
@@ -462,3 +464,19 @@ A platform for AI teammates ("bots") that each have memory you can read and edit
 - [Website](https://casama.ai)
 - [GitHub](https://github.com/casama-ai/casama)
 - Author: [@oliverbytes](https://github.com/oliverbytes)
+
+## hngt
+
+A free, zero-account public directory of live peer-to-peer video rooms and Google Meet rooms for studying together, coding buddies, gaming, and casual hangouts. Join, talk, and leave with no sign-up required.
+
+- [Website](https://hangouttt.me)
+- [GitHub](https://github.com/kuroi17/hangout)
+- Author: [@kuroi17](https://github.com/kuroi17)
+
+## flimsy
+
+Local-first visual studio for React, Next.js, Vue, Svelte, Astro, Solid, and HTML that syncs Tailwind CSS edits directly into your source code via AST.
+
+- [Website](https://www.npmjs.com/package/flimsy-dev)
+- [GitHub](https://github.com/kuroi17/flimsy)
+- Author: [@kuroi17](https://github.com/kuroi17)
