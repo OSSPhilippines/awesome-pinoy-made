@@ -1650,6 +1650,39 @@
       "organization": "Stackwares",
       "addedDate": null,
       "stars": null
+    },
+    {
+      "id": "attendance-record-integrity",
+      "name": "Attendance Record Integrity",
+      "slug": "attendance-record-integrity",
+      "description": "A Python command-line utility that compares student roster CSV exports to identify missing or unexpected records, duplicate student identifiers, and incorrect section assignments, with an aggregate reporting option.",
+      "iconUrl": null,
+      "bannerUrl": null,
+      "category": "tool",
+      "tags": [
+        "python",
+        "education",
+        "data-validation",
+        "csv",
+        "cli"
+      ],
+      "technologies": [
+        "Python"
+      ],
+      "author": {
+        "name": "kimtanong",
+        "github": "https://github.com/kimtanong",
+        "twitter": null
+      },
+      "links": {
+        "website": "https://pypi.org/project/attendance-record-integrity/",
+        "github": "https://github.com/kimtanong/attendance-record-integrity",
+        "npm": null,
+        "documentation": "https://github.com/kimtanong/attendance-record-integrity#readme"
+      },
+      "organization": null,
+      "addedDate": null,
+      "stars": null
     }
   ]
 }

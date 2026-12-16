@@ -62,6 +62,7 @@ A curated compilation of exceptional open-source projects crafted by talented Fi
   - [dataviz.ph](#datavizph)
 ---
 - [Casama](#casama)
+- [Attendance Record Integrity](#attendance-record-integrity)
 
 ## Vue Stripe
 
@@ -462,3 +463,11 @@ A platform for AI teammates ("bots") that each have memory you can read and edit
 - [Website](https://casama.ai)
 - [GitHub](https://github.com/casama-ai/casama)
 - Author: [@oliverbytes](https://github.com/oliverbytes)
+
+## Attendance Record Integrity
+
+A Python command-line utility that compares student roster CSV exports to identify missing or unexpected records, duplicate student identifiers, and incorrect section assignments, with an aggregate reporting option.
+
+- [Website](https://pypi.org/project/attendance-record-integrity/)
+- [GitHub](https://github.com/kimtanong/attendance-record-integrity)
+- Author: [@kimtanong](https://github.com/kimtanong)
