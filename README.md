@@ -62,6 +62,7 @@ A curated compilation of exceptional open-source projects crafted by talented Fi
   - [dataviz.ph](#datavizph)
 ---
 - [Casama](#casama)
+- [SolarMap.PH](#solarmapph)
 
 ## Vue Stripe
 
@@ -462,3 +463,11 @@ A platform for AI teammates ("bots") that each have memory you can read and edit
 - [Website](https://casama.ai)
 - [GitHub](https://github.com/casama-ai/casama)
 - Author: [@oliverbytes](https://github.com/oliverbytes)
+
+## SolarMap.PH
+
+SolarMap.PH maps likely rooftop solar installations in selected Philippine regions from satellite imagery.
+
+- [Website](https://solarmap.ph)
+- [GitHub](https://github.com/xmpuspus/solar-map-ph)
+- Author: [@xmpuspus](https://github.com/xmpuspus)
