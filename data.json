@@ -1650,6 +1650,37 @@
       "organization": "Stackwares",
       "addedDate": null,
       "stars": null
+    },
+    {
+      "id": "solar-map-ph",
+      "name": "SolarMap.PH",
+      "slug": "solar-map-ph",
+      "description": "SolarMap.PH maps likely rooftop solar installations in selected Philippine regions from satellite imagery.",
+      "iconUrl": null,
+      "bannerUrl": null,
+      "category": "visualization",
+      "tags": [
+        "solar",
+        "satellite-imagery"
+      ],
+      "technologies": [
+        "Python",
+        "CLIP"
+      ],
+      "author": {
+        "name": "xmpuspus",
+        "github": "https://github.com/xmpuspus",
+        "twitter": null
+      },
+      "links": {
+        "website": "https://solarmap.ph",
+        "github": "https://github.com/xmpuspus/solar-map-ph",
+        "npm": null,
+        "documentation": null
+      },
+      "organization": null,
+      "addedDate": null,
+      "stars": null
     }
   ]
 }
